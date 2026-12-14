@@ -1,0 +1,6 @@
+{
+  "name": "Symulator Decyzyjny TSL — Multi-Modal Logistics DSS",
+  "description": "Interaktywny system wspomagania decyzji logistycznych (DSS) do wielokryterialnego porównywania transportu drogowego, kolejowego, morskiego i lotniczego dla importera elektroniki.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

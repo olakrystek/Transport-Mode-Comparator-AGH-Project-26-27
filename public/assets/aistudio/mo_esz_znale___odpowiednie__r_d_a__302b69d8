@@ -1,0 +1,9 @@
+Parametr,Transport Drogowy (FTL/LTL),Transport Kolejowy (FCL/LCL),Transport Morski (FCL/LCL + dowóz),Transport Lotniczy (Cargo)
+Trasa 1: Szanghaj – Warszawa (~8 500–20 000 km),,,,
+Koszt frachtu głównego + dowóz,~11 500 EUR,~4 800 EUR,~2 600 EUR (przez Gdańsk/Hamburg),"~24 000 EUR (~2,40 EUR/kg)"
+Czas dostawy door-to-door,16–20 dni,18–22 dni,38–45 dni,4–6 dni
+Wskaźnik dostępności (0–100 pkt),75 pkt (ograniczenia celne/graniczne),65 pkt (stałe terminale Małaszewicze),55 pkt (wymaga dowozu z portu),70 pkt (wymaga lotniska cargo)
+Trasa 2: Madryt – Warszawa (~2 900 km),,,,
+Koszt frachtu głównego + dowóz,~2 800 EUR,~2 200 EUR,~1 900 EUR (Bilbao – Gdańsk + auto),"~9 500 EUR (~0,95 EUR/kg)"
+Czas dostawy door-to-door,4–5 dni,7–9 dni,12–15 dni,1–2 dni
+Wskaźnik dostępności (0–100 pkt),95 pkt (pełna sieć door-to-door),70 pkt (ograniczona liczba bocznic),45 pkt (nieopłacalny na krótkim dystansie),75 pkt (duża częstotliwość lotów UE)
